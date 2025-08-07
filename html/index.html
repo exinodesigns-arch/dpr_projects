@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Construction Daily Progress Report</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Construction Daily Progress Report</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Generate Daily Progress Report</h2>
+            <form id="reportForm">
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="taskName">Task Name:</label>
+                <input type="text" id="taskName" name="taskName" required>
+
+                <label for="progress">Progress (%):</label>
+                <input type="number" id="progress" name="progress" required>
+
+                <label for="attendance">Labor Attendance:</label>
+                <textarea id="attendance" name="attendance" required></textarea>
+
+                <label for="materials">Materials Used:</label>
+                <textarea id="materials" name="materials" required></textarea>
+
+                <label for="issues">Issues Encountered:</label>
+                <textarea id="issues" name="issues" required></textarea>
+
+                <button type="submit">Generate Report</button>
+            </form>
+        </section>
+
+        <section id="reportOutput" style="display: none;">
+            <h3>Generated Daily Progress Report</h3>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Construction Company</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
